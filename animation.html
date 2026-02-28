@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Animation</title>
+  <style>
+    .box {
+      width: 300px;
+      height: 200px;
+      border: 3px solid #333;
+      position: relative;
+      overflow: hidden;
+      background: #f0f0f0;
+    }
+
+    .ball {
+      width: 40px;
+      height: 40px;
+      background: crimson;
+      border-radius: 50%;
+      position: absolute;
+      animation: bounce 2s infinite alternate ease-in-out;
+    }
+
+    @keyframes bounce {
+      0%   { top: 0; left: 0; }
+      25%  { top: 0; left: 260px; }
+      50%  { top: 160px; left: 260px; }
+      75%  { top: 160px; left: 0; }
+      100% { top: 0; left: 0; }
+    }
+    .box-2 {
+      width: 300px;
+      height: 200px;
+      border: 3px solid #333;
+      position: relative;
+      overflow: hidden;
+      background: #f0f0f0;
+    }
+
+    .ball-2 {
+      width: 40px;
+      height: 40px;
+      background: crimson;
+      border-radius: 50%;
+      position: absolute;
+      animation: bounce 2s infinite alternate ease-in-out;
+    }
+
+    @keyframes bounce {
+      0%   { background-color: red;top: 0; left: 0; }
+      25%  { background-color: cyan;top: 0; left: 260px; }
+      50%  { background-color: lawngreen;top: 160px; left: 260px; }
+      75%  { background: #840bb4;top: 160px; left: 0;}
+      100% { background-color: pink;top: 0; left: 0;}
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="ball"></div>
+  </div>
+</body>
+</html>

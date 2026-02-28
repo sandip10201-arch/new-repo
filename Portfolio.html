@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandip Tamang | Portfolio</title>
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#f1f5f9;
+    line-height:1.6;
+}
+
+section{
+    padding:80px 10%;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#0f172a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 10%;
+    box-shadow:0 2px 10px rgba(0,0,0,0.5);
+    z-index:1000;
+}
+
+header h2{
+    color:#aed3e3;
+}
+
+nav a{
+    color:#f1f5f9;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#512bcf;
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding-top:120px;
+}
+
+.hero img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:4px solid #bdd7e0;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero p{
+    margin:10px 0;
+    color:#94a3b8;
+}
+
+.about{
+    text-align:center;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+
+.card{
+    background:#7389bf;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.6);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#96b0bb;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:10px 20px;
+    background:#b6d1dd;
+    color:#0f172a;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#a2b8c2;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+    nav{
+        margin-top:10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Sandip Tamang</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <img src="https://raw.githubusercontent.com/CodeBy-Manish/Images/refs/heads/main/IMG-20260228-WA0000.jpg" alt="Profile Photo">
+    <h1>Sandip Tamang</h1>
+    <p>Student</p>
+    <p>Email: sandip10201@email.com | Phone: 9849892273 Kathmandu, Nepal</p>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate learner . I am currently
+        learning Frontend development and exploring data and AI technologies.
+        I enjoy continuous learning and improving my technical skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 style="text-align:center;">Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="card">
+            <h3>Frontend</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <ul>
+                <li>Basic C++</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <ul>
+                <li>Git & GitHub</li>
+                <li>VS Code</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 style="text-align:center;">Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="card">
+            <h3>Student Result Management System</h3>
+            <p>A simple system to manage student records and calculate grades using C++.</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Blog Website</h3>
+            <p>A responsive blog website built using HTML and CSS with modern UI design.</p>
+        </div>
+
+        <div class="card">
+            <h3>Weather App UI</h3>
+            <p>A weather application interface design displaying real-time weather information.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <a class="btn" href="https://wa.me/9779849892273" target="_blank">
+        Text with me on WhatsApp
+    </a>
+    <br>
+    <a class="btn" href="mailto:sandip10201@email.com">
+        Send Email
+    </a>
+</section>
+
+</body>
+</html>
